@@ -2,8 +2,8 @@
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 
-![rank](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/addanz7/makefun-taste-home-dec14b-src/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/addanz7/makefun-taste-home-dec14b-src/reward.svg)
+![rank](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/addanz7/makefun-taste-home-dec14-src/rank.svg)
+![reward](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/addanz7/makefun-taste-home-dec14-src/reward.svg)
 
 A one-line taste-of-home entry for the make.fun bounty "Taste of Home: One Line, One Trick". It names one concrete cooking trick — yesterday's cold rice hitting a screaming-hot pan — and ties it to the family detail that sells it: everyone still fighting for the crispy bits stuck to the bottom.
 
